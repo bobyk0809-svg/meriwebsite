@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        .login-box {
+            background-color: white;
+            width: 300px;
+            margin: 100px auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 30px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-box">
+
+    <h1>Login</h1>
+
+    <form action="/login" method="POST">
+
+        <input type="text" name="username" placeholder="Enter your name">
+        <br>
+
+        <input type="password" name="password" placeholder="Enter password">
+        <br>
+
+        <button type="submit">Login</button>
+
+    </form>
+</div>
+
+       
+
+
+</body>
+</html>
